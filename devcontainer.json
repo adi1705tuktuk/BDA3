@@ -1,0 +1,6 @@
+{
+  "name": "giraph-codespace",
+  "build": { "dockerfile": "Dockerfile" },
+  "forwardPorts": [9870, 8088],
+  "postCreateCommand": "bash /workspace/setup_giraph.sh"
+}
